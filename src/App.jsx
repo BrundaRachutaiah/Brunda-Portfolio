@@ -104,7 +104,7 @@ const personalProjects = [
     image: '/projects/kaviospix.png',
     github: 'https://github.com/BrundaRachutaiah/kaviospix-frontend',
     githubBackend: 'https://github.com/BrundaRachutaiah/kaviospix-backend',
-    live: '',
+    live: 'https://kaviospix-frontend-fawn.vercel.app',
   },
   {
     id: 'p2',
@@ -137,7 +137,7 @@ const personalProjects = [
     image: '/projects/shopease.png',
     github: 'https://github.com/BrundaRachutaiah/ecommerce-frontend',
     githubBackend: 'https://github.com/BrundaRachutaiah/backend-e-commerce',
-    live: '',
+    live: 'https://ecommerce-frontend-phi-pink.vercel.app',
   },
 ]
 
