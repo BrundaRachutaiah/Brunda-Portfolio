@@ -92,7 +92,7 @@ const companyProjects = [
   },
 ]
 
-// image: put a screenshot of the app's frontend in /public/projects/
+// image: screenshot of the live app in /public/projects/
 // live:  leave '' to hide the Live button until the app is deployed
 const personalProjects = [
   {
@@ -101,7 +101,7 @@ const personalProjects = [
     tagline: 'Photo Album Platform',
     description: 'A photo album app with Google OAuth login, Cloudinary image uploads, album sharing with other users, favourites and image comments — secured with JWT and owner-based access control.',
     tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Passport.js', 'Cloudinary'],
-    image: '/projects/kaviospix.png',
+    image: '/projects/kaviospix.jpg',
     github: 'https://github.com/BrundaRachutaiah/kaviospix-frontend',
     githubBackend: 'https://github.com/BrundaRachutaiah/kaviospix-backend',
     live: 'https://kaviospix-frontend-fawn.vercel.app',
@@ -112,7 +112,7 @@ const personalProjects = [
     tagline: 'Task & Project Management',
     description: 'A task management app with teams, projects and tagged tasks. Track task status and owners, filter by project or team, and view progress reports built with Chart.js — behind JWT-protected routes.',
     tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Chart.js', 'JWT'],
-    image: '/projects/workasana.png',
+    image: '/projects/workasana.jpg',
     github: 'https://github.com/BrundaRachutaiah/workasana-frontend',
     githubBackend: 'https://github.com/BrundaRachutaiah/workasana-backend',
     live: 'https://workasana-frontend-six.vercel.app',
@@ -123,7 +123,7 @@ const personalProjects = [
     tagline: 'CRM Dashboard',
     description: 'A CRM system for managing leads, sales agents, and analytics. Features full lead lifecycle tracking, comment threads per lead, and analytics with Chart.js — pipeline pie charts and closed-by-agent bar charts.',
     tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Chart.js'],
-    image: '/projects/anvaya-crm.png',
+    image: '/projects/anvaya-crm.jpg',
     github: 'https://github.com/BrundaRachutaiah/CRM-frontend',
     githubBackend: 'https://github.com/BrundaRachutaiah/CRM-backend',
     live: 'https://crm-frontend-ashy-two.vercel.app',
@@ -134,7 +134,7 @@ const personalProjects = [
     tagline: 'E-Commerce Platform',
     description: 'A full-featured e-commerce platform with JWT authentication, session-based cart & wishlist, product filtering with URL sync, checkout with address management, and order history with verified purchase reviews.',
     tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Bootstrap', 'JWT'],
-    image: '/projects/shopease.png',
+    image: '/projects/shopease.jpg',
     github: 'https://github.com/BrundaRachutaiah/ecommerce-frontend',
     githubBackend: 'https://github.com/BrundaRachutaiah/backend-e-commerce',
     live: 'https://ecommerce-frontend-phi-pink.vercel.app',
